@@ -1,0 +1,12 @@
+`verilator_config
+// lint waivers for the RV32I core (reviewed)
+lint_off -rule DECLFILENAME
+// Trace/perf ports of the core are intentionally unused inside the SoC.
+lint_off -rule PINCONNECTEMPTY
+// Intentionally unused bits (reviewed):
+//  immgen 'instr'[6:0]     : opcode is decoded elsewhere; immgen only needs the immediate fields
+//  store_align 'funct3'[2] : only SB/SH/SW (funct3[2]=0) reach the store aligner
+//  mem 'addr'[31:AW+2,1:0] : word-addressed RAM; upper bits wrap, byte offset handled by strobes
+lint_off -rule UNUSEDSIGNAL -file "*rv32i_units.sv" -match "*'instr'[6:0]*"
+lint_off -rule UNUSEDSIGNAL -file "*rv32i_units.sv" -match "*'funct3'[2]*"
+lint_off -rule UNUSEDSIGNAL -file "*rv32i_mem.sv"   -match "*'addr'*"

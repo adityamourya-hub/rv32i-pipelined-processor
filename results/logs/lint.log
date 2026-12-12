@@ -1,0 +1,3 @@
+LINT PASS  rv32i_core
+LINT PASS  rv32i_soc
+LINT PASS  arty_rv32i_top

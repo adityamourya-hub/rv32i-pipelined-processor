@@ -1,0 +1,344 @@
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/add.elf build/rv32ui/add.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/addi.elf build/rv32ui/addi.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/and.elf build/rv32ui/and.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/andi.elf build/rv32ui/andi.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/auipc.elf build/rv32ui/auipc.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/beq.elf build/rv32ui/beq.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/bge.elf build/rv32ui/bge.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/bgeu.elf build/rv32ui/bgeu.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/blt.elf build/rv32ui/blt.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/bltu.elf build/rv32ui/bltu.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/bne.elf build/rv32ui/bne.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/jal.elf build/rv32ui/jal.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/jalr.elf build/rv32ui/jalr.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/lb.elf build/rv32ui/lb.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/lbu.elf build/rv32ui/lbu.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/lh.elf build/rv32ui/lh.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/lhu.elf build/rv32ui/lhu.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/lui.elf build/rv32ui/lui.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/lw.elf build/rv32ui/lw.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/or.elf build/rv32ui/or.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/ori.elf build/rv32ui/ori.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sb.elf build/rv32ui/sb.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sh.elf build/rv32ui/sh.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/simple.elf build/rv32ui/simple.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sll.elf build/rv32ui/sll.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/slli.elf build/rv32ui/slli.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/slt.elf build/rv32ui/slt.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/slti.elf build/rv32ui/slti.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sltiu.elf build/rv32ui/sltiu.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sltu.elf build/rv32ui/sltu.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sra.elf build/rv32ui/sra.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/srai.elf build/rv32ui/srai.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/srl.elf build/rv32ui/srl.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/srli.elf build/rv32ui/srli.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sub.elf build/rv32ui/sub.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/sw.elf build/rv32ui/sw.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/xor.elf build/rv32ui/xor.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/xori.elf build/rv32ui/xori.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/ld_st.elf build/rv32ui/ld_st.bin
+riscv64-unknown-elf-objcopy -O binary build/rv32ui/st_ld.elf build/rv32ui/st_ld.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/branch_flush.elf build/directed/branch_flush.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/fence_nop.elf build/directed/fence_nop.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/forward_priority.elf build/directed/forward_priority.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/hazard_load_use.elf build/directed/hazard_load_use.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/hazard_raw.elf build/directed/hazard_raw.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/illegal_in_shadow.elf build/directed/illegal_in_shadow.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/mem_subword.elf build/directed/mem_subword.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/trap_ebreak.elf build/directed/trap_ebreak.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/trap_illegal_csr.elf build/directed/trap_illegal_csr.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/trap_illegal_mul.elf build/directed/trap_illegal_mul.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/trap_illegal_zero.elf build/directed/trap_illegal_zero.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/trap_misaligned_jump.elf build/directed/trap_misaligned_jump.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/trap_misaligned_load.elf build/directed/trap_misaligned_load.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/trap_misaligned_store.elf build/directed/trap_misaligned_store.bin
+riscv64-unknown-elf-objcopy -O binary build/directed/x0_semantics.elf build/directed/x0_semantics.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_01.elf build/random/rand_01.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_02.elf build/random/rand_02.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_03.elf build/random/rand_03.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_04.elf build/random/rand_04.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_05.elf build/random/rand_05.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_06.elf build/random/rand_06.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_07.elf build/random/rand_07.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_08.elf build/random/rand_08.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_09.elf build/random/rand_09.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_10.elf build/random/rand_10.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_11.elf build/random/rand_11.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_12.elf build/random/rand_12.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_13.elf build/random/rand_13.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_14.elf build/random/rand_14.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_15.elf build/random/rand_15.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_16.elf build/random/rand_16.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_17.elf build/random/rand_17.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_18.elf build/random/rand_18.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_19.elf build/random/rand_19.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_20.elf build/random/rand_20.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_21.elf build/random/rand_21.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_22.elf build/random/rand_22.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_23.elf build/random/rand_23.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_24.elf build/random/rand_24.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_25.elf build/random/rand_25.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_26.elf build/random/rand_26.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_27.elf build/random/rand_27.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_28.elf build/random/rand_28.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_29.elf build/random/rand_29.bin
+riscv64-unknown-elf-objcopy -O binary build/random/rand_30.elf build/random/rand_30.bin
+python3 ../scripts/bin2hex.py build/rv32ui/add.bin build/rv32ui/add.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/add.elf > build/rv32ui/add.dump
+python3 ../scripts/bin2hex.py build/rv32ui/addi.bin build/rv32ui/addi.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/addi.elf > build/rv32ui/addi.dump
+riscv64-unknown-elf-nm -n build/rv32ui/addi.elf > build/rv32ui/addi.sym
+riscv64-unknown-elf-nm -n build/rv32ui/add.elf > build/rv32ui/add.sym
+python3 ../scripts/bin2hex.py build/rv32ui/and.bin build/rv32ui/and.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/andi.bin build/rv32ui/andi.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/andi.elf > build/rv32ui/andi.dump
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/and.elf > build/rv32ui/and.dump
+riscv64-unknown-elf-nm -n build/rv32ui/and.elf > build/rv32ui/and.sym
+riscv64-unknown-elf-nm -n build/rv32ui/andi.elf > build/rv32ui/andi.sym
+python3 ../scripts/bin2hex.py build/rv32ui/auipc.bin build/rv32ui/auipc.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/beq.bin build/rv32ui/beq.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/auipc.elf > build/rv32ui/auipc.dump
+riscv64-unknown-elf-nm -n build/rv32ui/auipc.elf > build/rv32ui/auipc.sym
+python3 ../scripts/bin2hex.py build/rv32ui/bge.bin build/rv32ui/bge.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/bge.elf > build/rv32ui/bge.dump
+riscv64-unknown-elf-nm -n build/rv32ui/bge.elf > build/rv32ui/bge.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/beq.elf > build/rv32ui/beq.dump
+python3 ../scripts/bin2hex.py build/rv32ui/bgeu.bin build/rv32ui/bgeu.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/beq.elf > build/rv32ui/beq.sym
+python3 ../scripts/bin2hex.py build/rv32ui/blt.bin build/rv32ui/blt.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/bgeu.elf > build/rv32ui/bgeu.dump
+riscv64-unknown-elf-nm -n build/rv32ui/bgeu.elf > build/rv32ui/bgeu.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/blt.elf > build/rv32ui/blt.dump
+python3 ../scripts/bin2hex.py build/rv32ui/bltu.bin build/rv32ui/bltu.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/blt.elf > build/rv32ui/blt.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/bltu.elf > build/rv32ui/bltu.dump
+python3 ../scripts/bin2hex.py build/rv32ui/bne.bin build/rv32ui/bne.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/bltu.elf > build/rv32ui/bltu.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/bne.elf > build/rv32ui/bne.dump
+riscv64-unknown-elf-nm -n build/rv32ui/bne.elf > build/rv32ui/bne.sym
+python3 ../scripts/bin2hex.py build/rv32ui/jal.bin build/rv32ui/jal.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/jalr.bin build/rv32ui/jalr.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/jalr.elf > build/rv32ui/jalr.dump
+riscv64-unknown-elf-nm -n build/rv32ui/jalr.elf > build/rv32ui/jalr.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/jal.elf > build/rv32ui/jal.dump
+riscv64-unknown-elf-nm -n build/rv32ui/jal.elf > build/rv32ui/jal.sym
+python3 ../scripts/bin2hex.py build/rv32ui/lb.bin build/rv32ui/lb.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/lb.elf > build/rv32ui/lb.dump
+riscv64-unknown-elf-nm -n build/rv32ui/lb.elf > build/rv32ui/lb.sym
+python3 ../scripts/bin2hex.py build/rv32ui/lbu.bin build/rv32ui/lbu.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/lh.bin build/rv32ui/lh.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/lbu.elf > build/rv32ui/lbu.dump
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/lh.elf > build/rv32ui/lh.dump
+riscv64-unknown-elf-nm -n build/rv32ui/lbu.elf > build/rv32ui/lbu.sym
+riscv64-unknown-elf-nm -n build/rv32ui/lh.elf > build/rv32ui/lh.sym
+python3 ../scripts/bin2hex.py build/rv32ui/lhu.bin build/rv32ui/lhu.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/lhu.elf > build/rv32ui/lhu.dump
+python3 ../scripts/bin2hex.py build/rv32ui/lui.bin build/rv32ui/lui.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/lhu.elf > build/rv32ui/lhu.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/lui.elf > build/rv32ui/lui.dump
+riscv64-unknown-elf-nm -n build/rv32ui/lui.elf > build/rv32ui/lui.sym
+python3 ../scripts/bin2hex.py build/rv32ui/lw.bin build/rv32ui/lw.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/or.bin build/rv32ui/or.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/lw.elf > build/rv32ui/lw.dump
+riscv64-unknown-elf-nm -n build/rv32ui/lw.elf > build/rv32ui/lw.sym
+python3 ../scripts/bin2hex.py build/rv32ui/ori.bin build/rv32ui/ori.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/or.elf > build/rv32ui/or.dump
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/ori.elf > build/rv32ui/ori.dump
+riscv64-unknown-elf-nm -n build/rv32ui/or.elf > build/rv32ui/or.sym
+riscv64-unknown-elf-nm -n build/rv32ui/ori.elf > build/rv32ui/ori.sym
+python3 ../scripts/bin2hex.py build/rv32ui/sb.bin build/rv32ui/sb.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sb.elf > build/rv32ui/sb.dump
+riscv64-unknown-elf-nm -n build/rv32ui/sb.elf > build/rv32ui/sb.sym
+python3 ../scripts/bin2hex.py build/rv32ui/sh.bin build/rv32ui/sh.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sh.elf > build/rv32ui/sh.dump
+riscv64-unknown-elf-nm -n build/rv32ui/sh.elf > build/rv32ui/sh.sym
+python3 ../scripts/bin2hex.py build/rv32ui/simple.bin build/rv32ui/simple.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/sll.bin build/rv32ui/sll.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/simple.elf > build/rv32ui/simple.dump
+riscv64-unknown-elf-nm -n build/rv32ui/simple.elf > build/rv32ui/simple.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sll.elf > build/rv32ui/sll.dump
+riscv64-unknown-elf-nm -n build/rv32ui/sll.elf > build/rv32ui/sll.sym
+python3 ../scripts/bin2hex.py build/rv32ui/slli.bin build/rv32ui/slli.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/slt.bin build/rv32ui/slt.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/slli.elf > build/rv32ui/slli.dump
+riscv64-unknown-elf-nm -n build/rv32ui/slli.elf > build/rv32ui/slli.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/slt.elf > build/rv32ui/slt.dump
+python3 ../scripts/bin2hex.py build/rv32ui/slti.bin build/rv32ui/slti.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/slt.elf > build/rv32ui/slt.sym
+python3 ../scripts/bin2hex.py build/rv32ui/sltiu.bin build/rv32ui/sltiu.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sltiu.elf > build/rv32ui/sltiu.dump
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/slti.elf > build/rv32ui/slti.dump
+riscv64-unknown-elf-nm -n build/rv32ui/slti.elf > build/rv32ui/slti.sym
+riscv64-unknown-elf-nm -n build/rv32ui/sltiu.elf > build/rv32ui/sltiu.sym
+python3 ../scripts/bin2hex.py build/rv32ui/sltu.bin build/rv32ui/sltu.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/sra.bin build/rv32ui/sra.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sltu.elf > build/rv32ui/sltu.dump
+riscv64-unknown-elf-nm -n build/rv32ui/sltu.elf > build/rv32ui/sltu.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sra.elf > build/rv32ui/sra.dump
+riscv64-unknown-elf-nm -n build/rv32ui/sra.elf > build/rv32ui/sra.sym
+python3 ../scripts/bin2hex.py build/rv32ui/srai.bin build/rv32ui/srai.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/srl.bin build/rv32ui/srl.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/srai.elf > build/rv32ui/srai.dump
+riscv64-unknown-elf-nm -n build/rv32ui/srai.elf > build/rv32ui/srai.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/srl.elf > build/rv32ui/srl.dump
+riscv64-unknown-elf-nm -n build/rv32ui/srl.elf > build/rv32ui/srl.sym
+python3 ../scripts/bin2hex.py build/rv32ui/srli.bin build/rv32ui/srli.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/srli.elf > build/rv32ui/srli.dump
+riscv64-unknown-elf-nm -n build/rv32ui/srli.elf > build/rv32ui/srli.sym
+python3 ../scripts/bin2hex.py build/rv32ui/sub.bin build/rv32ui/sub.hex 4096
+python3 ../scripts/bin2hex.py build/rv32ui/sw.bin build/rv32ui/sw.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sub.elf > build/rv32ui/sub.dump
+riscv64-unknown-elf-nm -n build/rv32ui/sub.elf > build/rv32ui/sub.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/sw.elf > build/rv32ui/sw.dump
+python3 ../scripts/bin2hex.py build/rv32ui/xor.bin build/rv32ui/xor.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/sw.elf > build/rv32ui/sw.sym
+python3 ../scripts/bin2hex.py build/rv32ui/xori.bin build/rv32ui/xori.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/xor.elf > build/rv32ui/xor.dump
+riscv64-unknown-elf-nm -n build/rv32ui/xor.elf > build/rv32ui/xor.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/xori.elf > build/rv32ui/xori.dump
+python3 ../scripts/bin2hex.py build/rv32ui/ld_st.bin build/rv32ui/ld_st.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/xori.elf > build/rv32ui/xori.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/ld_st.elf > build/rv32ui/ld_st.dump
+python3 ../scripts/bin2hex.py build/rv32ui/st_ld.bin build/rv32ui/st_ld.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/ld_st.elf > build/rv32ui/ld_st.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/rv32ui/st_ld.elf > build/rv32ui/st_ld.dump
+python3 ../scripts/bin2hex.py build/directed/branch_flush.bin build/directed/branch_flush.hex 4096
+riscv64-unknown-elf-nm -n build/rv32ui/st_ld.elf > build/rv32ui/st_ld.sym
+python3 ../scripts/bin2hex.py build/directed/fence_nop.bin build/directed/fence_nop.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/branch_flush.elf > build/directed/branch_flush.dump
+riscv64-unknown-elf-nm -n build/directed/branch_flush.elf > build/directed/branch_flush.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/fence_nop.elf > build/directed/fence_nop.dump
+python3 ../scripts/bin2hex.py build/directed/forward_priority.bin build/directed/forward_priority.hex 4096
+riscv64-unknown-elf-nm -n build/directed/fence_nop.elf > build/directed/fence_nop.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/forward_priority.elf > build/directed/forward_priority.dump
+python3 ../scripts/bin2hex.py build/directed/hazard_load_use.bin build/directed/hazard_load_use.hex 4096
+riscv64-unknown-elf-nm -n build/directed/forward_priority.elf > build/directed/forward_priority.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/hazard_load_use.elf > build/directed/hazard_load_use.dump
+python3 ../scripts/bin2hex.py build/directed/hazard_raw.bin build/directed/hazard_raw.hex 4096
+riscv64-unknown-elf-nm -n build/directed/hazard_load_use.elf > build/directed/hazard_load_use.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/hazard_raw.elf > build/directed/hazard_raw.dump
+python3 ../scripts/bin2hex.py build/directed/illegal_in_shadow.bin build/directed/illegal_in_shadow.hex 4096
+riscv64-unknown-elf-nm -n build/directed/hazard_raw.elf > build/directed/hazard_raw.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/illegal_in_shadow.elf > build/directed/illegal_in_shadow.dump
+python3 ../scripts/bin2hex.py build/directed/mem_subword.bin build/directed/mem_subword.hex 4096
+riscv64-unknown-elf-nm -n build/directed/illegal_in_shadow.elf > build/directed/illegal_in_shadow.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/mem_subword.elf > build/directed/mem_subword.dump
+python3 ../scripts/bin2hex.py build/directed/trap_ebreak.bin build/directed/trap_ebreak.hex 4096
+riscv64-unknown-elf-nm -n build/directed/mem_subword.elf > build/directed/mem_subword.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/trap_ebreak.elf > build/directed/trap_ebreak.dump
+python3 ../scripts/bin2hex.py build/directed/trap_illegal_csr.bin build/directed/trap_illegal_csr.hex 4096
+riscv64-unknown-elf-nm -n build/directed/trap_ebreak.elf > build/directed/trap_ebreak.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/trap_illegal_csr.elf > build/directed/trap_illegal_csr.dump
+python3 ../scripts/bin2hex.py build/directed/trap_illegal_mul.bin build/directed/trap_illegal_mul.hex 4096
+riscv64-unknown-elf-nm -n build/directed/trap_illegal_csr.elf > build/directed/trap_illegal_csr.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/trap_illegal_mul.elf > build/directed/trap_illegal_mul.dump
+riscv64-unknown-elf-nm -n build/directed/trap_illegal_mul.elf > build/directed/trap_illegal_mul.sym
+python3 ../scripts/bin2hex.py build/directed/trap_illegal_zero.bin build/directed/trap_illegal_zero.hex 4096
+python3 ../scripts/bin2hex.py build/directed/trap_misaligned_jump.bin build/directed/trap_misaligned_jump.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/trap_illegal_zero.elf > build/directed/trap_illegal_zero.dump
+riscv64-unknown-elf-nm -n build/directed/trap_illegal_zero.elf > build/directed/trap_illegal_zero.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/trap_misaligned_jump.elf > build/directed/trap_misaligned_jump.dump
+python3 ../scripts/bin2hex.py build/directed/trap_misaligned_load.bin build/directed/trap_misaligned_load.hex 4096
+riscv64-unknown-elf-nm -n build/directed/trap_misaligned_jump.elf > build/directed/trap_misaligned_jump.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/trap_misaligned_load.elf > build/directed/trap_misaligned_load.dump
+python3 ../scripts/bin2hex.py build/directed/trap_misaligned_store.bin build/directed/trap_misaligned_store.hex 4096
+riscv64-unknown-elf-nm -n build/directed/trap_misaligned_load.elf > build/directed/trap_misaligned_load.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/trap_misaligned_store.elf > build/directed/trap_misaligned_store.dump
+riscv64-unknown-elf-nm -n build/directed/trap_misaligned_store.elf > build/directed/trap_misaligned_store.sym
+python3 ../scripts/bin2hex.py build/directed/x0_semantics.bin build/directed/x0_semantics.hex 4096
+python3 ../scripts/bin2hex.py build/random/rand_01.bin build/random/rand_01.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/directed/x0_semantics.elf > build/directed/x0_semantics.dump
+riscv64-unknown-elf-nm -n build/directed/x0_semantics.elf > build/directed/x0_semantics.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_01.elf > build/random/rand_01.dump
+python3 ../scripts/bin2hex.py build/random/rand_02.bin build/random/rand_02.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_01.elf > build/random/rand_01.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_02.elf > build/random/rand_02.dump
+python3 ../scripts/bin2hex.py build/random/rand_03.bin build/random/rand_03.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_02.elf > build/random/rand_02.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_03.elf > build/random/rand_03.dump
+riscv64-unknown-elf-nm -n build/random/rand_03.elf > build/random/rand_03.sym
+python3 ../scripts/bin2hex.py build/random/rand_04.bin build/random/rand_04.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_04.elf > build/random/rand_04.dump
+riscv64-unknown-elf-nm -n build/random/rand_04.elf > build/random/rand_04.sym
+python3 ../scripts/bin2hex.py build/random/rand_05.bin build/random/rand_05.hex 4096
+python3 ../scripts/bin2hex.py build/random/rand_06.bin build/random/rand_06.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_06.elf > build/random/rand_06.dump
+riscv64-unknown-elf-nm -n build/random/rand_06.elf > build/random/rand_06.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_05.elf > build/random/rand_05.dump
+python3 ../scripts/bin2hex.py build/random/rand_07.bin build/random/rand_07.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_05.elf > build/random/rand_05.sym
+python3 ../scripts/bin2hex.py build/random/rand_08.bin build/random/rand_08.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_07.elf > build/random/rand_07.dump
+riscv64-unknown-elf-nm -n build/random/rand_07.elf > build/random/rand_07.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_08.elf > build/random/rand_08.dump
+python3 ../scripts/bin2hex.py build/random/rand_09.bin build/random/rand_09.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_08.elf > build/random/rand_08.sym
+python3 ../scripts/bin2hex.py build/random/rand_10.bin build/random/rand_10.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_09.elf > build/random/rand_09.dump
+riscv64-unknown-elf-nm -n build/random/rand_09.elf > build/random/rand_09.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_10.elf > build/random/rand_10.dump
+python3 ../scripts/bin2hex.py build/random/rand_11.bin build/random/rand_11.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_10.elf > build/random/rand_10.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_11.elf > build/random/rand_11.dump
+python3 ../scripts/bin2hex.py build/random/rand_12.bin build/random/rand_12.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_11.elf > build/random/rand_11.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_12.elf > build/random/rand_12.dump
+python3 ../scripts/bin2hex.py build/random/rand_13.bin build/random/rand_13.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_12.elf > build/random/rand_12.sym
+python3 ../scripts/bin2hex.py build/random/rand_14.bin build/random/rand_14.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_14.elf > build/random/rand_14.dump
+riscv64-unknown-elf-nm -n build/random/rand_14.elf > build/random/rand_14.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_13.elf > build/random/rand_13.dump
+python3 ../scripts/bin2hex.py build/random/rand_15.bin build/random/rand_15.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_13.elf > build/random/rand_13.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_15.elf > build/random/rand_15.dump
+riscv64-unknown-elf-nm -n build/random/rand_15.elf > build/random/rand_15.sym
+python3 ../scripts/bin2hex.py build/random/rand_16.bin build/random/rand_16.hex 4096
+python3 ../scripts/bin2hex.py build/random/rand_17.bin build/random/rand_17.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_16.elf > build/random/rand_16.dump
+riscv64-unknown-elf-nm -n build/random/rand_16.elf > build/random/rand_16.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_17.elf > build/random/rand_17.dump
+riscv64-unknown-elf-nm -n build/random/rand_17.elf > build/random/rand_17.sym
+python3 ../scripts/bin2hex.py build/random/rand_18.bin build/random/rand_18.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_18.elf > build/random/rand_18.dump
+riscv64-unknown-elf-nm -n build/random/rand_18.elf > build/random/rand_18.sym
+python3 ../scripts/bin2hex.py build/random/rand_19.bin build/random/rand_19.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_19.elf > build/random/rand_19.dump
+python3 ../scripts/bin2hex.py build/random/rand_20.bin build/random/rand_20.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_19.elf > build/random/rand_19.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_20.elf > build/random/rand_20.dump
+riscv64-unknown-elf-nm -n build/random/rand_20.elf > build/random/rand_20.sym
+python3 ../scripts/bin2hex.py build/random/rand_21.bin build/random/rand_21.hex 4096
+python3 ../scripts/bin2hex.py build/random/rand_22.bin build/random/rand_22.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_21.elf > build/random/rand_21.dump
+riscv64-unknown-elf-nm -n build/random/rand_21.elf > build/random/rand_21.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_22.elf > build/random/rand_22.dump
+python3 ../scripts/bin2hex.py build/random/rand_23.bin build/random/rand_23.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_22.elf > build/random/rand_22.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_23.elf > build/random/rand_23.dump
+python3 ../scripts/bin2hex.py build/random/rand_24.bin build/random/rand_24.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_23.elf > build/random/rand_23.sym
+python3 ../scripts/bin2hex.py build/random/rand_25.bin build/random/rand_25.hex 4096
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_24.elf > build/random/rand_24.dump
+riscv64-unknown-elf-nm -n build/random/rand_24.elf > build/random/rand_24.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_25.elf > build/random/rand_25.dump
+python3 ../scripts/bin2hex.py build/random/rand_26.bin build/random/rand_26.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_25.elf > build/random/rand_25.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_26.elf > build/random/rand_26.dump
+python3 ../scripts/bin2hex.py build/random/rand_27.bin build/random/rand_27.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_26.elf > build/random/rand_26.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_27.elf > build/random/rand_27.dump
+python3 ../scripts/bin2hex.py build/random/rand_28.bin build/random/rand_28.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_27.elf > build/random/rand_27.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_28.elf > build/random/rand_28.dump
+python3 ../scripts/bin2hex.py build/random/rand_29.bin build/random/rand_29.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_28.elf > build/random/rand_28.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_29.elf > build/random/rand_29.dump
+python3 ../scripts/bin2hex.py build/random/rand_30.bin build/random/rand_30.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_29.elf > build/random/rand_29.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/random/rand_30.elf > build/random/rand_30.dump
+riscv64-unknown-elf-objcopy -O binary build/demo/demo.elf build/demo/demo.bin
+python3 ../scripts/bin2hex.py build/demo/demo.bin build/demo/demo.hex 4096
+riscv64-unknown-elf-nm -n build/random/rand_30.elf > build/random/rand_30.sym
+riscv64-unknown-elf-objdump -d -M no-aliases,numeric build/demo/demo.elf > build/demo/demo.dump
+riscv64-unknown-elf-nm -n build/demo/demo.elf > build/demo/demo.sym

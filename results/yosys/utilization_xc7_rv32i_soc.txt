@@ -1,0 +1,32 @@
+
+9. Printing statistics.
+
+=== rv32i_soc ===
+
+   Number of wires:               1898
+   Number of wire bits:           8061
+   Number of public wires:         188
+   Number of public wire bits:    2042
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3030
+     BUFG                            1
+     CARRY4                         78
+     FDCE                          511
+     FDPE                           12
+     FDRE                            8
+     IBUF                            2
+     INV                           530
+     LUT1                           84
+     LUT2                          279
+     LUT3                          265
+     LUT4                          196
+     LUT5                          307
+     LUT6                          371
+     MUXF7                         237
+     MUXF8                          87
+     OBUF                           42
+     RAM32M                         12
+     RAMB36E1                        8
+

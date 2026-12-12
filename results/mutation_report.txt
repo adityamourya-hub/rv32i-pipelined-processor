@@ -1,0 +1,15 @@
+Project 2 mutation (fault-injection) report
+================================================================
+baseline (unmutated RTL, all target programs): PASS
+M1 forwarding priority inverted (WB before MEM)    directed/forward_priority       -> KILLED ['FAIL(tb)']
+M2 load-use interlock removed                      directed/hazard_load_use        -> KILLED ['FAIL(tb)']
+M3 no IF/ID flush on taken branch                  directed/branch_flush           -> KILLED ['FAIL(tb)']
+M4 regfile write-through bypass removed            directed/hazard_raw             -> KILLED ['FAIL(tb)']
+M5 x0 forwarded from EX/MEM                        directed/x0_semantics           -> KILLED ['FAIL(tb)']
+M6 SRA behaves as SRL                              rv32ui/sra                    -> KILLED ['FAIL(tb)']
+M7 SB always writes byte lane 0                    rv32ui/sb                     -> KILLED ['FAIL(tb)']
+M8 trapping store still writes memory              directed/trap_misaligned_store  -> KILLED ['FAIL(iss-compare)']
+M9 decoder accepts M-extension (MUL as ADD)        directed/trap_illegal_mul       -> KILLED ['FAIL(tb)']
+M10 BLTU uses a signed compare                     rv32ui/bltu                   -> KILLED ['FAIL(tb)']
+================================================================
+mutants killed: 10/10

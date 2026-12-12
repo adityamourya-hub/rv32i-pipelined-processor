@@ -1,0 +1,33 @@
+
+10. Printing statistics.
+
+=== arty_rv32i_top ===
+
+   Number of wires:               1943
+   Number of wire bits:           8241
+   Number of public wires:         197
+   Number of public wire bits:    2032
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3065
+     BUFG                            1
+     CARRY4                         85
+     FDCE                          539
+     FDPE                           12
+     FDRE                            8
+     IBUF                            2
+     INV                           560
+     LUT1                           84
+     LUT2                          278
+     LUT3                          258
+     LUT4                          201
+     LUT5                          309
+     LUT6                          375
+     MMCME2_BASE                     1
+     MUXF7                         237
+     MUXF8                          87
+     OBUF                            8
+     RAM32M                         12
+     RAMB36E1                        8
+

@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""
+gen_random_test.py -- Constrained-random RV32I program generator.
+
+Produces self-terminating assembly programs that stress the pipeline:
+  * a working set of only 8 registers (x11..x18) -> RAW hazards at every
+    distance, double writes to the same rd, load-use pairs, x0 destinations
+  * every RV32I computational instruction, all load/store widths at aligned
+    random offsets inside a 256-byte data window (base x9, never overwritten)
+  * forward branches (all six conditions) / JAL / JALR skipping 1..3
+    instructions -> wrong-path instructions that must be flushed
+  * bounded backward loops (counter x19)
+Correctness is judged by lock-step comparison against verification/rv32i_iss.py
+(the program ends with "li gp,1; ecall" so the TB riscvtest verdict also holds).
+
+Usage: gen_random_test.py --seed N --count 400 --out programs/random/rand_N.S
+"""
+import argparse
+import random
+
+WORK = [f"x{r}" for r in range(11, 19)]
+RTYPE = ["add", "sub", "sll", "slt", "sltu", "xor", "srl", "sra", "or", "and"]
+ITYPE = ["addi", "slti", "sltiu", "xori", "ori", "andi"]
+SHIFT_I = ["slli", "srli", "srai"]
+BR = ["beq", "bne", "blt", "bge", "bltu", "bgeu"]
+LOADS = [("lb", 1), ("lbu", 1), ("lh", 2), ("lhu", 2), ("lw", 4)]
+STORES = [("sb", 1), ("sh", 2), ("sw", 4)]
+
+
+class Gen:
+    def __init__(self, seed):
+        self.r = random.Random(seed)
+        self.lines = []
+        self.pending = {}           # instruction index -> labels to place before it
+        self.n = 0
+        self.lab = 0
+
+    def rd(self, allow_x0=True):
+        if allow_x0 and self.r.random() < 0.04:
+            return "x0"
+        return self.r.choice(WORK)
+
+    def rs(self):
+        return "x0" if self.r.random() < 0.05 else self.r.choice(WORK)
+
+    def emit(self, s):
+        for lb in self.pending.pop(self.n, []):
+            self.lines.append(f"{lb}:")
+        self.lines.append("    " + s)
+        self.n += 1
+
+    def label_ahead(self, skip):
+        self.lab += 1
+        name = f"L{self.lab}"
+        self.pending.setdefault(self.n + 1 + skip, []).append(name)
+        return name
+
+    def simple(self):
+        """One non-control instruction."""
+        r = self.r.random()
+        if r < 0.30:
+            self.emit(f"{self.r.choice(RTYPE)} {self.rd()}, {self.rs()}, {self.rs()}")
+        elif r < 0.50:
+            self.emit(f"{self.r.choice(ITYPE)} {self.rd()}, {self.rs()}, {self.r.randint(-2048, 2047)}")
+        elif r < 0.58:
+            self.emit(f"{self.r.choice(SHIFT_I)} {self.rd()}, {self.rs()}, {self.r.randint(0, 31)}")
+        elif r < 0.63:
+            self.emit(f"lui {self.rd()}, {self.r.randint(0, 0xFFFFF)}")
+        elif r < 0.66:
+            self.emit(f"auipc {self.rd()}, {self.r.randint(0, 0xFFFFF)}")
+        elif r < 0.84:
+            op, w = self.r.choice(LOADS)
+            self.emit(f"{op} {self.rd()}, {self.r.randrange(0, 256, w)}(x9)")
+        else:
+            op, w = self.r.choice(STORES)
+            self.emit(f"{op} {self.rs()}, {self.r.randrange(0, 256, w)}(x9)")
+
+    def control(self):
+        r = self.r.random()
+        skip = self.r.randint(1, 3)
+        if r < 0.70:
+            self.emit(f"{self.r.choice(BR)} {self.rs()}, {self.rs()}, {self.label_ahead(skip)}")
+        elif r < 0.85:
+            self.emit(f"jal {self.rd()}, {self.label_ahead(skip)}")
+        else:
+            # la x10, target ; jalr rd, 0(x10)   (la = auipc+addi -> 2 instructions)
+            self.lab += 1
+            name = f"L{self.lab}"
+            self.pending.setdefault(self.n + 2 + skip, []).append(name)   # la, jalr, skip..., label
+            self.emit(f"la x10, {name}")
+            self.emit(f"jalr {self.rd()}, 0(x10)")
+        for _ in range(skip):
+            self.simple()
+
+    def loop(self):
+        self.lab += 1
+        name = f"Loop{self.lab}"
+        self.emit(f"li x19, {self.r.randint(2, 4)}")
+        self.lines.append(f"{name}:")
+        for _ in range(self.r.randint(2, 6)):
+            self.simple()
+        self.emit("addi x19, x19, -1")
+        self.emit(f"bnez x19, {name}")
+
+    def build(self, count):
+        while self.n < count:
+            r = self.r.random()
+            if r < 0.80:
+                self.simple()
+            elif r < 0.97:
+                self.control()
+            else:
+                self.loop()
+        for _ in range(4):        # land any label pointing past the end
+            self.emit("nop")
+        assert not self.pending, f"unplaced labels: {self.pending}"
+        return self.lines
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seed", type=int, required=True)
+    ap.add_argument("--count", type=int, default=400)
+    ap.add_argument("--out", required=True)
+    a = ap.parse_args()
+    g = Gen(a.seed)
+    body = g.build(a.count)
+    rnd = random.Random(a.seed ^ 0x5A5A)
+    with open(a.out, "w") as f:
+        f.write(f"# Auto-generated by verification/gen_random_test.py --seed {a.seed} "
+                f"--count {a.count}\n#include \"riscv_test.h\"\nRVTEST_RV32U\nRVTEST_CODE_BEGIN\n")
+        f.write("    la x9, rdata\n")
+        for reg in WORK:
+            f.write(f"    li {reg}, {rnd.randint(-2**31, 2**31 - 1)}\n")
+        f.write("\n".join(body) + "\n")
+        f.write("    li gp, 1\n    ecall\n")
+        f.write("    .data\n    .align 4\nrdata:\n")
+        for _ in range(64):
+            f.write(f"    .word 0x{rnd.getrandbits(32):08x}\n")
+    print(f"wrote {a.out}: {g.n} instructions")
+
+
+if __name__ == "__main__":
+    main()

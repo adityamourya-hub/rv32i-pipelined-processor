@@ -1,0 +1,67 @@
+RV32I functional coverage -- merged from 89 test runs
+================================================================
+[retired instruction classes]
+  HIT  insn.lui                                 2064
+  HIT  insn.auipc                                732
+  HIT  insn.jal                                  522
+  HIT  insn.jalr                                 434
+  HIT  insn.beq                                  442
+  HIT  insn.bne                                 6612
+  HIT  insn.blt                                  215
+  HIT  insn.bge                                  354
+  HIT  insn.bltu                                 627
+  HIT  insn.bgeu                                 372
+  HIT  insn.lb                                   458
+  HIT  insn.lh                                   523
+  HIT  insn.lw                                  4154
+  HIT  insn.lbu                                  568
+  HIT  insn.lhu                                  415
+  HIT  insn.sb                                   722
+  HIT  insn.sh                                   643
+  HIT  insn.sw                                  1134
+  HIT  insn.addi                               13610
+  HIT  insn.slti                                 369
+  HIT  insn.sltiu                                370
+  HIT  insn.xori                                 371
+  HIT  insn.ori                                  408
+  HIT  insn.andi                                3787
+  HIT  insn.slli                                 628
+  HIT  insn.srli                                 810
+  HIT  insn.srai                                 292
+  HIT  insn.add                                  657
+  HIT  insn.sub                                  480
+  HIT  insn.sll                                  336
+  HIT  insn.slt                                  337
+  HIT  insn.sltu                                 376
+  HIT  insn.xor                                  338
+  HIT  insn.srl                                  333
+  HIT  insn.sra                                  342
+  HIT  insn.or                                   393
+  HIT  insn.and                                  338
+  HIT  insn.fence                                 53
+  HIT  insn.ecall                                 82
+  HIT  insn.ebreak                                 1
+  HIT  insn.illegal                                3
+[hazards / control / memory events]
+  HIT  haz_load_use_stall                       3886
+  HIT  haz_fwd_rs1_from_mem                     7111
+  HIT  haz_fwd_rs1_from_wb                      6441
+  HIT  haz_fwd_rs2_from_mem                     2765
+  HIT  haz_fwd_rs2_from_wb                       745
+  HIT  haz_fwd_priority_double_write            1011
+  HIT  haz_regfile_wb_id_bypass                 5750
+  HIT  ctl_branch_taken_flush                   5345
+  HIT  ctl_branch_not_taken                     3278
+  HIT  ctl_jal_flush                             522
+  HIT  ctl_jalr_flush                            433
+  HIT  mem_load_after_store_same_word            357
+  HIT  arch_x0_write_attempt                     359
+[halt causes]
+  HIT  halt.ecall                                 82
+  HIT  halt.ebreak                                 1
+  HIT  halt.illegal                                3
+  HIT  halt.misaligned_fetch                       1
+  HIT  halt.misaligned_load                        1
+  HIT  halt.misaligned_store                       1
+================================================================
+bins covered: 60/60 (100.0 %)

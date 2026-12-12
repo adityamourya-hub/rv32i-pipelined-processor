@@ -1,0 +1,18 @@
+Project 2 regression  2026-12-12T07:29:54Z
+iverilog: Icarus Verilog version 12.0 (stable) () | verilator: Verilator 5.020 2024-01-01 rev (Debian 5.020-1) | gcc: riscv64-unknown-elf-gcc (13.2.0-11ubuntu1+12) 13.2.0
+-----------------------------------------------------------------------
+lint (verilator -Wall: core, soc, board top)       PASS 
+build programs (rv32ui, directed, random, demo)    PASS 
+compile tb_rv32i (iverilog -g2012)                 PASS 
+official riscv-tests rv32ui (vs ISS) (40 tests)    PASS 
+directed pipeline/trap tests (vs ISS) (15 tests)   PASS 
+constrained-random programs, 30 seeds (vs ISS) (30 tests) PASS 
+C demo program (UART output + TOHOST)              PASS 
+reset in the middle of execution (3 programs)      PASS 
+board top smoke test (115200-baud UART)            PASS 
+functional coverage (60/60 (100.0 %))              PASS 
+yosys synth_xilinx (core, soc, board top)          PASS 
+mutation check (10 injected bugs killed)           PASS 
+-----------------------------------------------------------------------
+programs executed: 89  passed: 89  failed: 0
+PROJECT 2 RESULT: 12 passed, 0 failed

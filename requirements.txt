@@ -1,0 +1,2 @@
+# ISS, scoreboard, random generator and coverage use only the standard library.
+matplotlib>=3.7      # figures only

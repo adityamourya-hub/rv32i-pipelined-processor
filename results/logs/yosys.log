@@ -1,0 +1,125 @@
+== rv32i_core
+  Number of cells:               3595
+  BUFG                            1
+  CARRY4                         66
+  FDCE                          683
+  FDPE                            6
+  LUT1                           33
+  LUT2                          351
+  LUT3                          303
+  LUT4                          218
+  LUT5                          210
+  LUT6                          351
+  MUXF7                         162
+  MUXF8                          58
+  RAM32M                         12
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.0.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.0.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.0.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.0.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.0.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.1.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.1.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.1.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.1.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.1.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.2.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.2.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.2.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.2.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.2.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.3.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.3.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.3.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.3.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_dmem.mem.0.3.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.0.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.0.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.0.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.0.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.1.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.1.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.1.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.1.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.2.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.2.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.2.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.2.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.3.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.3.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.3.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port rv32i_soc.u_imem.mem.0.3.DOPBDOP from 8 bits to 4 bits.
+== rv32i_soc
+  Number of cells:               3030
+  BUFG                            1
+  CARRY4                         78
+  FDCE                          511
+  FDPE                           12
+  FDRE                            8
+  LUT1                           84
+  LUT2                          279
+  LUT3                          265
+  LUT4                          196
+  LUT5                          307
+  LUT6                          371
+  MUXF7                         237
+  MUXF8                          87
+  RAM32M                         12
+  RAMB36E1                        8
+rtl/arty_rv32i_top.sv:29: Warning: Replacing floating point parameter u_mmcm.CLKIN1_PERIOD = 10.000000 with string.
+rtl/arty_rv32i_top.sv:29: Warning: Replacing floating point parameter u_mmcm.CLKFBOUT_MULT_F = 10.000000 with string.
+rtl/arty_rv32i_top.sv:29: Warning: Replacing floating point parameter u_mmcm.CLKOUT0_DIVIDE_F = 20.000000 with string.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.0.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.0.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.0.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.0.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.0.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.1.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.1.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.1.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.1.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.1.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.2.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.2.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.2.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.2.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.2.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.3.DIADI from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.3.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.3.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.3.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_dmem.mem.0.3.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.0.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.0.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.0.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.0.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.1.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.1.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.1.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.1.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.2.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.2.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.2.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.2.DOPBDOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.3.DOADO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.3.DOBDO from 64 bits to 32 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.3.DOPADOP from 8 bits to 4 bits.
+Warning: Resizing cell port arty_rv32i_top.u_soc.u_imem.mem.0.3.DOPBDOP from 8 bits to 4 bits.
+== arty_rv32i_top
+  Number of cells:               3065
+  BUFG                            1
+  CARRY4                         85
+  FDCE                          539
+  FDPE                           12
+  FDRE                            8
+  LUT1                           84
+  LUT2                          278
+  LUT3                          258
+  LUT4                          201
+  LUT5                          309
+  LUT6                          375
+  MMCME2_BASE                     1
+  MUXF7                         237
+  MUXF8                          87
+  RAM32M                         12
+  RAMB36E1                        8

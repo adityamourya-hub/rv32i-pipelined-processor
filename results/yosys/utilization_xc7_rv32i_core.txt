@@ -1,0 +1,30 @@
+
+6. Printing statistics.
+
+=== rv32i_core ===
+
+   Number of wires:               1912
+   Number of wire bits:           6672
+   Number of public wires:         218
+   Number of public wire bits:    2385
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3595
+     BUFG                            1
+     CARRY4                         66
+     FDCE                          683
+     FDPE                            6
+     IBUF                           66
+     INV                           691
+     LUT1                           33
+     LUT2                          351
+     LUT3                          303
+     LUT4                          218
+     LUT5                          210
+     LUT6                          351
+     MUXF7                         162
+     MUXF8                          58
+     OBUF                          384
+     RAM32M                         12
+

@@ -10,6 +10,33 @@ independent Python instruction-set simulator.
 
 ![Architecture](docs/figures/p2_architecture.png)
 
+## Demo: a fresh run, start to finish
+
+Everything in this section was produced by cloning the repo onto a clean Ubuntu 24.04
+machine (Icarus Verilog 12.0, Verilator 5.020, Yosys 0.33, riscv64-unknown-elf-gcc 13.2)
+on 2026-12-12 and running it. These are **simulation results**; no Arty A7 board was
+connected for this capture.
+
+**A C program compiled with GCC and executed by the core.** The text is what the SoC's
+UART transmitted in simulation (the greeting string is hard-coded in the C source).
+
+![C program running on the core](docs/demo/c_program_on_core.png)
+
+**Full regression: 89 programs (40 official riscv-tests, 15 directed, 30 random, C demo, resets), coverage, synthesis**
+
+![Regression run](docs/demo/regression_run.png)
+
+**Pipeline waveform (`hazard_load_use` test).** Each row is the PC held in one stage.
+At ~405 ns a load-use hazard raises `stall_f`/`stall_d` for one cycle (PC `90`/`94`
+held, a bubble enters EX), then `fwd_a`/`fwd_b` switch to the MEM/WB forwarding paths.
+
+![Pipeline waveform](docs/demo/pipeline_waveform.png)
+
+Reproduce all three images with `bash scripts/demo/make_demo.sh`.
+
+<!-- Hardware slot: add a photo of the Arty A7-35T running the bitstream and a
+     serial-terminal capture of the same UART text (e.g. docs/demo/arty_uart.jpg) here. -->
+
 ## What actually ran
 
 | Item | Status | Evidence |

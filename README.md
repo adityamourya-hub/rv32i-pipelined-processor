@@ -8,6 +8,10 @@ constrained-random programs and a compiled C program. Everything except the
 timing-dependent C demo is checked **instruction by instruction** against an
 independent Python instruction-set simulator.
 
+**Start here:** [Simulation demo](#demo-a-fresh-run-start-to-finish) · [Verification results](#what-actually-ran) · [Architecture](#architecture)
+
+For students and RTL developers studying pipelined RISC-V implementations, this repository includes an independent reference simulator, hazard tests and reproducible waveforms. Hardware execution and Vivado timing are not yet validated.
+
 ![Architecture](docs/figures/p2_architecture.png)
 
 ## Demo: a fresh run, start to finish

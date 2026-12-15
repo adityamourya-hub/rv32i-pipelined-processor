@@ -1,5 +1,10 @@
 # RV32I five-stage pipelined RISC-V processor
 
+<!-- portfolio-context -->
+**Research track — Compute.** Processor microarchitecture and differential instruction-level verification. [Research index](https://github.com/adityamourya-hub).
+<!-- /portfolio-context -->
+
+
 A textbook **IF → ID → EX → MEM → WB** in-order RV32I core: full forwarding,
 a dedicated hazard unit, precise exceptions, block-RAM memories, a small SoC
 (LEDs, UART, cycle counter) and an Arty A7-35T top level. It runs **all 40
